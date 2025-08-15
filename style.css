@@ -1,0 +1,21 @@
+body{
+    background-color: #212121;
+}
+.main{
+    display: flex;
+    justify-content: center;
+align-items: center;
+}
+#heading{
+    text-align: center;
+    color: whitesmoke;
+}
+
+.box{
+    width: 100px;
+    height: 100px;
+    border: 2px solid whitesmoke;
+    margin: 10px;
+
+
+}
